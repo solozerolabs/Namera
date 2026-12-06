@@ -2,6 +2,9 @@ name: CI
 
 on:
   push:
+    # Default branch only: a PR branch already runs via pull_request, so an
+    # unfiltered push billed every PR commit twice.
+    branches: [master]
   pull_request:
 
 jobs:
